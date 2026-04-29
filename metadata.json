@@ -1,0 +1,8 @@
+{
+  "name": "3aqdi - عقدي",
+  "description": "An AI-powered contract analysis assistant for Algerian employees. Scans contracts, explains legal terms in simple language, detects red flags, and ensures compliance with Algerian Labor Law (Loi 90-11).",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
